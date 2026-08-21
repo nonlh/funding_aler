@@ -62,4 +62,4 @@ This repository is a research artifact, not a production trading system. It does
 
 ## Development note
 
-The broader project was developed iteratively with substantial AI coding assistance. The value of this snapshot is the research workflow and the explicit, inspectable logic rather than a claim of solo production engineering.
+AI coding tools were used as implementation assistants during development, but the research logic, iteration, validation, and system understanding were hands-on. The project can be explained and modified end to end.
